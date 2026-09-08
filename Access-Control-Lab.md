@@ -1,5 +1,7 @@
 # Part one
 (Instructions from the lab worksheet are in italics)
+
+
 _**Instructions:**_
 _Enabling Windows Firewall Logs_
 	_In order to see all of the activity from the actions we are taking, we need to enable Windows Firewall logs._
