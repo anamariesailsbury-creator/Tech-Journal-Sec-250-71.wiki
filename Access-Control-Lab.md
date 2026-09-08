@@ -33,7 +33,6 @@ If it says access denied, add permissions on the wwwroot folder (Pro Tip: This i
 Test it out by entering localhost/web1.html. You should see your web page.
 Now check connectivity to neighbor’s pages by browsing for http://TheirActualIPaddressHere/web1.html.
 
-
 Deliverable 1
 <img width="1920" height="1080" alt="Screenshot 2026-09-07 185416" src="https://github.com/user-attachments/assets/1f77a8d1-c031-4ab4-a67e-976c4b35f0f4" />
 
