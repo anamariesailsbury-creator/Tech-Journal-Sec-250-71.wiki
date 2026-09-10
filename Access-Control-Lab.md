@@ -92,17 +92,22 @@ _Take a snip of the result when Neighbor 2 edits (or attempts to edit) the file.
 _Deliverable 4: Answer the following questions based on your experience in this lab:_
 _Why is it important to have multiple layers of access instead of relying on just one? Give a specific example from the lab._
 
+    Because if you multiple layers of security you have extra padding. If one layer of your security is broken you'll still have another in between your data and the hacker. In the lab we made sure that multiple people couldn't be logged in at the same time on one machine, kicking out another user to maintain integrity.
 
 _When you blocked your neighbor's web access with the firewall, it was very secure… but they couldn't access your website at all. In a real business, you need to balance security with legitimate access. Describe one scenario where you might need to allow access through a firewall while still maintaining security._
 
+     You could allow it so that certain IP addresses could access the web or certified people were allowed through. 
 
 _Imagine you accidentally gave a user "Full Control" permissions instead of "Read Only" on a folder containing sensitive company financial data. What could go wrong? What would be the potential consequences?_
 
+      If you accidently gave someone full control horrible thigs could happen, especially if the information sensitive or confidential. The person could mess with the financial records causing customers information and the companies information to be tampered with leading to mis-information.
 
 _You created user accounts with "simple passwords for sharing purposes" in this lab. Why would this be a terrible idea in a real production environment? What should you do instead?_
 
+     For one of the passwords I made for the lab I just had the password be the same as the username which would be super easy to guess. In the real world that would be the worst idea ever, having a secure password is crucial. You should try to have a different password for every thing you would use a password for, avoiding repeats or common knowledge about yourself. Using numbers and symbols is a good idea to make sure you are super secure.
 
 _Think about a website or online service you use regularly. Identify at least TWO types of access control that service probably uses to protect your data. Be specific._
 
+     Amazon music using two factor authentication.
 
 # Part two
