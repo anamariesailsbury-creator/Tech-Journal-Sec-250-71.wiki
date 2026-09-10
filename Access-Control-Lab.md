@@ -23,13 +23,13 @@ I had to ask for help on where to find the place to enable ISS
 _Start up a browser and enter localhost in the URL. You should get the generic splash page for Windows Internet Information Service (IIS). If you ever want to test changes, then use this as a quick spot check._
 _In order to make sure we know which computers and web servers you are dealing with, create a personal page. _
 _Copy the following into notepad:_
-<html>
-<body bgcolor="33bb77">
-This is FirstName Lastname’s web page … sweet!
-</body>
-</html>
-_Save it to “C:\inetpub\wwwroot” as “web1.html” _
-_If it says access denied, add permissions on the wwwroot folder (Pro Tip: This is access control in action!) 🡪 Right-click on folder, Properties, add your user if not there, and give full permission for that user. #SharingIsCaring_
+_<html>_
+_<body bgcolor="33bb77">_
+_This is FirstName Lastname’s web page … sweet!_
+_</body>_
+_</html>_
+__Save it to “C:\inetpub\wwwroot” as “web1.html” __
+__If it says access denied, add permissions on the wwwroot folder (Pro Tip: This is access control in action!) 🡪 Right-click on folder, Properties, add your user if not there, and give full permission for that user. #SharingIsCaring__
 
 I needed help with saving my website. I need further clarification on the intructions because I didn't understand the last bit.
 
