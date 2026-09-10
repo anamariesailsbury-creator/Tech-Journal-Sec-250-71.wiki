@@ -108,6 +108,7 @@ _You created user accounts with "simple passwords for sharing purposes" in this 
 
 _Think about a website or online service you use regularly. Identify at least TWO types of access control that service probably uses to protect your data. Be specific._
 
-     Amazon music using two factor authentication.
+     Amazon music using two factor authentication with either a phone number or an email. It also utilizes user access control to make sure users aren't removing or editing existing songs that aren't theirs.
 
 # Part two
+
