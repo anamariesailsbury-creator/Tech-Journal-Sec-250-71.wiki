@@ -111,4 +111,82 @@ _Think about a website or online service you use regularly. Identify at least TW
      Amazon music using two factor authentication with either a phone number or an email. It also utilizes user access control to make sure users aren't removing or editing existing songs that aren't theirs.
 
 # Part two
+_Instructions:_
+_More Network Access Control_
+_Open Windows Firewall Advanced Settings again_
+_Look at the top of the window_
+
+_Deliverable 1: Answer the following questions_
+_What does "Inbound connections" show for each profile (Domain, Private, Public)? What is the default behavior… block or allow?_
+     The default is "Inbound connections do not match a rule are blocked" for Domain, Private, and Public.
+
+_Why might this default make sense from a security perspective?_
+     If something does not follow the rules it is a good idea to not allow it to access your machine.
+
+_Create a new inbound rule to block Remote Desktop._
+_New Rule → Port → TCP → Specific port: 3389_
+_Block the connection → All profiles → Name it "Block RDP"_
+_Create a new inbound rule to block a specific neighbor's IP completely:_
+_New Rule → Custom → All programs_
+_Any protocol → Scope tab_
+_Under "Remote IP address" → "These IP addresses" → Add [neighbor's IP]_
+_Block → All profiles → Name it "Block [Neighbor 2’s Name]"_
+_Deliverable 2: Take a screenshot showing your custom firewall rules list_
+_Test both rules:_
+_Both neighbors should now attempt an RDP session to the middle computer._
+_Enable the two “File and Printer Sharing (Echo Request - ICMPv4-in)” rules_
+_Have the blocked IP  attempt to ping the middle computer._
+_Deliverable 3: Take a screenshot of a failed RDP session for your neighbors._
+_Deliverable 4: Take a screenshot of a failed ping from the blocked IP address._
+_Delete/disable all your custom rules before continuing_
+
+_Log Correlation & Attack Timeline_
+_Now you'll act as a security analyst investigating a simulated incident._
+_Have a Neighbor 1 perform these actions in order:_
+_Successfully access your web1.html three times_
+_Try to RDP with wrong password three times_
+_Successfully RDP with correct credentials one time_
+_Access your web1.html once more while RDP'd in_
+_Now re-enable your firewall rule blocking port 80 and your rule blocking RDP._
+_Have Neighbor 2:_
+_Attempt to access your web1.html five times_
+_Attempt RDP two times_
+_Review and analyze IIS logs_
+_Open File Explorer and navigate to: C:\inetpub\logs\LogFiles\W3SVC1\_
+_Open the most recent log file (named with today's date, format: u_exYYMMDD.log). You can open this in Notepad. It will show all HTTP requests to your web server_
+_Look for columns including:_
+_date and time - when the request occurred_
+_c-ip - client IP address (who made the request)_
+_cs-uri-stem - the file requested (like /web1.html)_
+_sc-status - HTTP status code (200 = success, 404 = not found)_
+_Review and analyze logs in Windows Event Viewer_
+_Right click on the start menu_
+_Choose Event Viewer from the menu_
+_Navigate to: Windows Logs → Security_
+_Click Filter Current Log in the right panel_
+_In the Event IDs field, type: 4624,4625 and click OK_
+_Event ID 4624 = Successful login_
+_Event ID 4625 = Failed login attempt_
+_Look for these details in each event:_
+_Date and Time_
+_Source Network Address (the IP trying to connect)_
+_Logon Type (Type 3 or Type 5 = Network Login)_
+_Account Name (username used)_
+
+_Deliverable 5: Create an Attack Timeline (well, what would be an attack timeline if we had been attacked…). Fill in entries for:_
+_All web access attempts (successful and blocked)_
+_All RDP attempts (successful and failed)_
+
+
+_Deliverable 6: Answer these analysis questions_
+_What activity shows up in IIS logs but NOT in Event Viewer?_
+
+_What activity shows up in Event Viewer but NOT in IIS logs?_
+
+_Which neighbor's blocked web attempts appear in your logs? Why?_
+
+_If you saw 50 Event ID 4625 entries in 2 minutes, what would that indicate?_
+
+_How many failed login attempts before you'd investigate?_
+
 
