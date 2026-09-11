@@ -132,6 +132,8 @@ _Any protocol → Scope tab_
 _Under "Remote IP address" → "These IP addresses" → Add [neighbor's IP]_
 _Block → All profiles → Name it "Block [Neighbor 2’s Name]"_
 _Deliverable 2: Take a screenshot showing your custom firewall rules list_
+<img width="1920" height="1080" alt="Screenshot 2026-09-10 212508" src="https://github.com/user-attachments/assets/0c7def47-16b2-4e0a-a042-7621133ed9e4" />
+
 _Test both rules:_
 _Both neighbors should now attempt an RDP session to the middle computer._
 _Enable the two “File and Printer Sharing (Echo Request - ICMPv4-in)” rules_
