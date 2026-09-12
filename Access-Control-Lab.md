@@ -139,7 +139,11 @@ _Both neighbors should now attempt an RDP session to the middle computer._
 _Enable the two “File and Printer Sharing (Echo Request - ICMPv4-in)” rules_
 _Have the blocked IP  attempt to ping the middle computer._
 _Deliverable 3: Take a screenshot of a failed RDP session for your neighbors._
+<img width="1920" height="1080" alt="Screenshot 2026-09-12 105855" src="https://github.com/user-attachments/assets/fb40a642-6e15-42d2-8a2d-008daaa0e113" />
+
 _Deliverable 4: Take a screenshot of a failed ping from the blocked IP address._
+<img width="1920" height="1080" alt="Screenshot 2026-09-12 111033" src="https://github.com/user-attachments/assets/66800941-11aa-42ac-84ef-96f370f93283" />
+
 _Delete/disable all your custom rules before continuing_
 
 _Log Correlation & Attack Timeline_
@@ -175,20 +179,26 @@ _Source Network Address (the IP trying to connect)_
 _Logon Type (Type 3 or Type 5 = Network Login)_
 _Account Name (username used)_
 
+The above instructions were very confusing and we had to try multiple times to get the required information. A lot of trial and error.
+
 _Deliverable 5: Create an Attack Timeline (well, what would be an attack timeline if we had been attacked…). Fill in entries for:_
 _All web access attempts (successful and blocked)_
 _All RDP attempts (successful and failed)_
-
+<img width="928" height="449" alt="Screenshot 2026-09-12 125028" src="https://github.com/user-attachments/assets/8a1072cd-9df3-4e62-bfe1-fa979dbad339" />
 
 _Deliverable 6: Answer these analysis questions_
 _What activity shows up in IIS logs but NOT in Event Viewer?_
+      Web access is shown on IIS logs.
 
 _What activity shows up in Event Viewer but NOT in IIS logs?_
+      RDP access is shown in Event Viewer.
 
 _Which neighbor's blocked web attempts appear in your logs? Why?_
+      10.0.17.20 the is one who was blocked. The other user that didn't get block isn't logged because the wall was just not tracking traffic because it was off.
 
 _If you saw 50 Event ID 4625 entries in 2 minutes, what would that indicate?_
+       It would indicate that someone was trying to logon in rapid succession and failing, meaning they were most likely trying to login when they aren't supposed to.
 
 _How many failed login attempts before you'd investigate?_
-
+       Roughly 5-7 attempts, because I have a lot of passwords so sometimes it takes a couple try's but that many I would get suspicious.
 
