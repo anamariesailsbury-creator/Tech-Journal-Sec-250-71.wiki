@@ -188,17 +188,22 @@ _All RDP attempts (successful and failed)_
 
 _Deliverable 6: Answer these analysis questions_
 _What activity shows up in IIS logs but NOT in Event Viewer?_
+
       Web access is shown on IIS logs.
 
 _What activity shows up in Event Viewer but NOT in IIS logs?_
+
       RDP access is shown in Event Viewer.
 
 _Which neighbor's blocked web attempts appear in your logs? Why?_
+
       10.0.17.20 the is one who was blocked. The other user that didn't get block isn't logged because the wall was just not tracking traffic because it was off.
 
 _If you saw 50 Event ID 4625 entries in 2 minutes, what would that indicate?_
+
        It would indicate that someone was trying to logon in rapid succession and failing, meaning they were most likely trying to login when they aren't supposed to.
 
 _How many failed login attempts before you'd investigate?_
+
        Roughly 5-7 attempts, because I have a lot of passwords so sometimes it takes a couple try's but that many I would get suspicious.
 
