@@ -26,10 +26,10 @@
 -Verification of all critical updates for correctness has to be provided through the application to ensure that no critical update is wrong and that the critical updates are accurate in all respects and not partially.
 
 ### Preservation of the Integrity of the Data in Storage
-- This refers to the integrity of the data in the underlying database of any application or data under the custody of any application. It should not be possible for anybody to modify this data directly without the authorized provisions of the application.
+-This refers to the integrity of the data in the underlying database of any application or data under the custody of any application. It should not be possible for anybody to modify this data directly without the authorized provisions of the application.
 
 ### Preservation of the Integrity of the Data while in Transmission
-- Application security should consider the security of the data while in transmission and ensure secure transmission of critical data through mechanisms like encryption.
+-Application security should consider the security of the data while in transmission and ensure secure transmission of critical data through mechanisms like encryption.
 
 ### Importance of an Effective Application Design and Development Life Cycle
 -Strong testing at various phases of development right from Unit Testing to System Testing to Integrated Testing has to be ensured.
