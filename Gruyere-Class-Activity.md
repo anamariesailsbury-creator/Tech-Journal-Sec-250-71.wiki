@@ -9,15 +9,18 @@ Answers to the three reflection questions at the end of each challenge (these mi
 
 <img width="1920" height="1080" alt="Screenshot 2026-09-14 182429" src="https://github.com/user-attachments/assets/f01cd655-1f82-4314-a56b-805967a4d5b7" />
 Reflection questions
+
 Which OWASP Top 10 category (or categories) does this fit into? (owasp.org/Top10)
 
-
+   -A02 - Security Misconfiguration 
  
 What kind of impact could this vulnerability have?
 
-
+  - It could allow people to see your access instance number allowing them to enter your program and mess with it. It is allowing people that aren't you into it.
  
 How would you fix this vulnerability?
+
+  - A process that checks code being put into the website would help prevent instances like this. Making sure that people can't put code into the website to change it.
 
 ## 2
 <img width="1920" height="1080" alt="Screenshot 2026-09-14 182952" src="https://github.com/user-attachments/assets/f3238728-43e9-4c70-9e44-4ca7eb124e61" />
