@@ -30,13 +30,15 @@ How would you fix this vulnerability?
 Reflection questions
 Which OWASP Top 10 category (or categories) does this fit into? (owasp.org/Top10)
 
-
+  - A10 - Mishandling of Exceptional Conditions.
  
 What kind of impact could this vulnerability have?
 
-
+  - It is letting people see your cookies.
  
 How would you fix this vulnerability?
+
+  - Add more limits on what will show to just anyone. Making sure that their customers information isn't available to anyone except to customer.
 
 ## 3
 
