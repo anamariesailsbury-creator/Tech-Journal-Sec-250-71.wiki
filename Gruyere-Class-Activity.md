@@ -49,13 +49,15 @@ How would you fix this vulnerability?
 Reflection questions
 Which OWASP Top 10 category (or categories) does this fit into? ([owasp.org/Top10](https://top10.owasp.org/2025/))
 
-
+   A05 - Infection
  
 What kind of impact could this vulnerability have?
 
-
+   It allows people to inject info into other peoples pages allowing for unknown info to be present
  
 How would you fix this vulnerability?
+
+   Using a safe API to make sure the unwanted info is not brought over to your profile.
 
 ## 4
 
@@ -66,7 +68,7 @@ How would you fix this vulnerability?
 Reflection questions
 Which OWASP Top 10 category (or categories) does this fit into? ([owasp.org/Top10](https://top10.owasp.org/2025/))
 
-
+   A01 - Broken Access Control
  
 What kind of impact could this vulnerability have?
 
