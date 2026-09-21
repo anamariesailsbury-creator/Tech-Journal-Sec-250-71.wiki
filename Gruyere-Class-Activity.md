@@ -1,10 +1,3 @@
-----------
-## 
-Submit everything as one combined document, not a separate file per challenge. For every challenge, I'll need:
-A screenshot of every step you take, with a quick description under each one so I can follow along with what you did.
-A screenshot of the result of your "attack."
-Answers to the three reflection questions at the end of each challenge (these might take a little outside digging, and that's expected!).
-------------
 ## 1
 <img width="1920" height="1080" alt="Screenshot 2026-09-14 182348" src="https://github.com/user-attachments/assets/15dce74d-904c-4b96-b76a-1bef4b8a7f4a" />
 
