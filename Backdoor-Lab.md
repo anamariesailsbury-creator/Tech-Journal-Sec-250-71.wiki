@@ -40,7 +40,7 @@ _Rules #2 and #3: To the same file, we’re going to add two rules that logs sys
 _Bind Rule: -a always,exit -F arch=b64 -S bind -k socket-bind_
 _Connect Rule: -a always,exit -F arch=b64 -S connect -k socket-connect      _
 _Save file and restart audit using this command: sudo systemctl restart auditd_
-_Deliverable 1: Screenshot of your rules file like the one below._
+_Deliverable 1: Screenshot of your rules file._
 <img width="1437" height="953" alt="Screenshot 2026-09-21 183437" src="https://github.com/user-attachments/assets/ec4b192c-6152-4e8e-ab50-7f4d82c2dd88" />
 
 
@@ -123,20 +123,21 @@ Deliverable 10: A screenshot of all three ausearch outputs like the screenshot b
 
 _Part 7: Reflection_
 _Deliverable 11: Answer the following questions based on your experience in this lab:_
-_Explain, in your own words, how the nc -lvp 8001 listener and nc X.X.X.X 8001 client produced an interactive shell. Which side is executing the shell process in each variant?_
 
+_Explain, in your own words, how the nc -lvp 8001 listener and nc X.X.X.X 8001 client produced an interactive shell. Which side is executing the shell process in each variant?_
+   One side is listening for any activity of that specific port and the other side is joining in and sending messages or interacting. The shell is being executed on the nc X.X.X.X 8001 side.
 
 _What is the difference in behavior between nc -lvp 8001 and nc -lvp 8001 -e /bin/bash? Why does the -e option change the attacker's capabilities?_
-
+    The -e makes it so that the /bin/bash executes after connecting, allowing for different permissions.
 
 _Why does sending plain text (e.g., echo “password is 1337” > FakeEvidenceHere.txt) demonstrate persistence of command execution, and where is that file stored?_
-
+    The file is stored on the victims machine because the plain text was echoed into a txt document keeping it in the system.
 
 _How might an attacker escalate from this simple shell to long-term control? List at least three techniques (e.g., persistence mechanisms, privilege escalation, scheduling tasks)._
-
+    Escalating privileges to gain more access to the machine, making sure that you are able to get back easily by adding in a command of some sort, continuing to connect into the machine and change it to allow you in more.
 
 _Examine the ausearch output from your bash-from-nc rule. What specific information does the audit log capture about the bash execution? Identify at least 4 key fields (e.g., timestamp, user, process ID, parent process) and explain why each would be valuable to a security analyst._
-
+    User is easy to find which allows you to see users on the machine. You can see the date that someone interacted with the machine h=giving crucial information on when something happened. The parent process will be right in front of the child process showing how two processes connect. Process ID's will tell you what was done on the machine. 
 
 _Your audit rule captured the bash execution on port 8001. If an attacker used port 443 instead (HTTPS), would your current rules still detect the activity? Why or why not? How might you modify your audit rules to be more flexible?_
-
+    They wouldn't because it is only looking out for 8001 connection and no others. You could make it include multiple ports or have it look for anything in between port certain numbers.
