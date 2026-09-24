@@ -56,11 +56,11 @@ _Bob: You should see the message from Eve._
 _Deliverable 2: Screenshot of both Bob and Eve’s screen._
 _Label each screenshot with the students name and whether or not you were Bob or Eve. I.e John as Eve_
 
-Me as Eve below
+Me as Eve
 <img width="770" height="388" alt="Screenshot 2026-09-21 184450" src="https://github.com/user-attachments/assets/f7413cb2-8043-4ac5-b849-85fc6519a15f" />
 
 
-Gavin as Bob below
+Gavin as Bob 
 <img width="373" height="188" alt="image (3)" src="https://github.com/user-attachments/assets/1babb8c9-1ed7-409e-a82b-1da9063546d9" />
 
 
@@ -73,14 +73,14 @@ _Eve should not see much, but is now logged into Bob's system and can type comma
 _Eve:  Run the command hostname. You should see the computer name of Bob's host._
 _Deliverable 3: Bob and Eve take a screenshot of inputs and outputs_
 
-Me as Eve below
+Me as Eve
 <img width="695" height="193" alt="Screenshot 2026-09-21 184932" src="https://github.com/user-attachments/assets/46097c23-0386-44a3-9929-7676556ec678" />
 
 
 _Eve: Run the ifconfig  which should display the IP address of Bob's system._
 _Deliverable 4: Bob and Eve take a screenshot of inputs and outputs_
 
-Me as Eve below
+Me as Eve
 <img width="797" height="485" alt="Screenshot 2026-09-21 185010" src="https://github.com/user-attachments/assets/b7659778-7f24-4a56-b185-ced2186c079b" />
 
 
@@ -89,7 +89,7 @@ _echo “password is 1337”>FakeEvidenceHere.txt     _
 _Bob: Open new terminal & enter the command: cat FakeEvidenceHere.txt    _
 _Deliverable 5: Bob and Eve take a screenshot of inputs and outputs_
 
-Me as Eve below
+Me as Eve
 <img width="582" height="262" alt="Screenshot 2026-09-21 185946" src="https://github.com/user-attachments/assets/3085a5e3-9b31-4594-8c4e-7b6ba06879d5" />
 
 
@@ -98,7 +98,7 @@ Part 5: Switch!
 Repeat all of Part 3 and Part 4 with roles switched. 
 Deliverable 6-9: Same snips as deliverables 2-5 this time as the opposite role.
 
-Me as Bob below
+Me as Bob
 <img width="890" height="222" alt="Screenshot 2026-09-21 184642" src="https://github.com/user-attachments/assets/ca64975e-6034-4a7a-b0b4-c56cc0735093" />
 
 Gavin as Eve in all photos below
