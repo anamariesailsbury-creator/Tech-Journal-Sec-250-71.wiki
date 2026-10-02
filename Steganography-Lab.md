@@ -17,12 +17,15 @@ _“copy /b image.bmp + SuperSecretCyberData.txt   stego.bmp”_
 
 _Part 2: Examining the “stego.bmp” File_
 _Deliverable 3: Screenshot “stego.bmp” with the image still showing when opened with Microsoft Paint. _
+
 <img width="1920" height="1080" alt="Screenshot 2026-09-29 204741" src="https://github.com/user-attachments/assets/3094cbd4-79e7-4488-9e40-f0a65a11b863" />
 
 
 _Deliverable 4: Screenshot of “stego.bmp” in notepad, showing “Passwords are yummy!” at the bottom of the file. _
+
 <img width="1920" height="1080" alt="Screenshot 2026-09-29 204929" src="https://github.com/user-attachments/assets/b82d67fa-dda4-494f-957c-c68bdd8e4cf8" />
 
 
 _Deliverable 5: Screenshot the file size of “stego.bmp” and Write how much the file size grew from image.bmp’s file size.  _
+
 <img width="1920" height="1080" alt="Screenshot 2026-09-29 204949" src="https://github.com/user-attachments/assets/1585c1bd-353e-4145-8da2-b5fe58376603" />
