@@ -51,8 +51,8 @@ _Leave this window open. If it’s closed, the program will stop running. Then, 
 _Start a new Wireshark capture._
 _Scan each other with an Intense Scan with UDP profile. Note: Only let the service scan run for about 15 mins. Then cancel. A full UDP scan in our environment took an hour while no one else was running a scan… so don’t do that._
 
-### _Deliverable 3: _
-_What additional information could you find out about the services the hosts were running? _
+### _Deliverable 3:_
+_What additional information could you find out about the services the hosts were running?_
 
 
 _What port number do you see, and can anyone else in the class see it? Be sure to include screenshots._
