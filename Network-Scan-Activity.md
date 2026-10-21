@@ -16,8 +16,8 @@ _Deliverable 1: Below, create a table with the options and descriptions of what 
 
 
 
-| Header 1 | Header 2 | Header 3 |
-| --- | --- | --- |
+| Options | What they do |
+| --- | --- |
 | nmap | Row 1, Cell 2 |
 | -sV | Row 2, Cell 2 |
 | -T4 | Row 2, Cell 2 |
