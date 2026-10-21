@@ -12,7 +12,13 @@ _Select Quick scan plus under profile. Be sure to note the commands being used f
 _Copy the command in the below, then break down what the options are. To find the options, select the Profile tab at the top of the screen, then Edit. Look through all the tabs to see all the options._
 
 _Deliverable 1: Below, create a table with the options and descriptions of what they do._
+<img width="474" height="38" alt="Screenshot 2026-10-19 183619" src="https://github.com/user-attachments/assets/d3f40918-9ebb-4c18-9564-63a5b68e2a6c" />
 
+
+| Header 1 | Header 2 | Header 3 |
+| --- | --- | --- |
+| Row 1, Cell 1 | Row 1, Cell 2 | Row 1, Cell 3 |
+| Row 2, Cell 1 | Row 2, Cell 2 | Row 2, Cell 3 |
 
 
 
