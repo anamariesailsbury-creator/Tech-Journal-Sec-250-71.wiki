@@ -18,21 +18,23 @@ _Deliverable 1: Below, create a table with the options and descriptions of what 
 
 | Options | What they do |
 | --- | --- |
-| nmap | Row 1, Cell 2 |
-| -sV | Row 2, Cell 2 |
-| -T4 | Row 2, Cell 2 |
-| -O | Row 2, Cell 2 |
-| -F | Row 2, Cell 2 |
-| --version-light | Row 2, Cell 2 |
-| 10.0.17.46-48 | Row 2, Cell 2 |
-
-
+| nmap | Network scanning/port scanner |
+| -sV | Opensource network scanning |
+| -T4 | Timing Template Agressive |
+| -O | OS Detection |
+| -F | Command flag |
+| --version-light | Version |
+| 10.0.17.46-48 | Ip address to scan |
 
 
 _Start a new Wireshark capture_
 _Launch the scan._
 
 _## Deliverable 2: Fill out the following questions with screenshots for all of the hosts you scanned (should be three total)._
+<img width="526" height="292" alt="Screenshot 2026-10-19 184135" src="https://github.com/user-attachments/assets/e3d93baf-6dc6-4297-bb5e-8c977abc9e8b" />
+<img width="528" height="358" alt="Screenshot 2026-10-19 184157" src="https://github.com/user-attachments/assets/8857c28c-23bd-44e7-9ac4-df4d7a87e71f" />
+<img width="540" height="302" alt="Screenshot 2026-10-19 184216" src="https://github.com/user-attachments/assets/d115eea6-3860-4339-88dd-fcc973ebd2e7" />
+
 _What is the IP?_
 
 
