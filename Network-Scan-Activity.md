@@ -15,10 +15,16 @@ _Deliverable 1: Below, create a table with the options and descriptions of what 
 <img width="474" height="38" alt="Screenshot 2026-10-19 183619" src="https://github.com/user-attachments/assets/d3f40918-9ebb-4c18-9564-63a5b68e2a6c" />
 
 
-| Header 1 | Header 2 | Header 3 |
-| --- | --- | --- |
-| Row 1, Cell 1 | Row 1, Cell 2 | Row 1, Cell 3 |
-| Row 2, Cell 1 | Row 2, Cell 2 | Row 2, Cell 3 |
+
+
+| nmap | Row 1, Cell 2 |
+| -sV | Row 2, Cell 2 |
+| -T4 | Row 2, Cell 2 |
+| -O | Row 2, Cell 2 |
+| -F | Row 2, Cell 2 |
+| --version-light | Row 2, Cell 2 |
+| 10.0.17.46-48 | Row 2, Cell 2 |
+
 
 
 
