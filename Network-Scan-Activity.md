@@ -32,8 +32,6 @@ _Launch the scan._
 
 _## Deliverable 2: Fill out the following questions with screenshots for all of the hosts you scanned (should be three total)._
 <img width="526" height="292" alt="Screenshot 2026-10-19 184135" src="https://github.com/user-attachments/assets/e3d93baf-6dc6-4297-bb5e-8c977abc9e8b" />
-<img width="528" height="358" alt="Screenshot 2026-10-19 184157" src="https://github.com/user-attachments/assets/8857c28c-23bd-44e7-9ac4-df4d7a87e71f" />
-<img width="540" height="302" alt="Screenshot 2026-10-19 184216" src="https://github.com/user-attachments/assets/d115eea6-3860-4339-88dd-fcc973ebd2e7" />
 
 _What is the IP?_
 
@@ -46,14 +44,44 @@ _What services were running on open ports?_
 
 _What is the OS?_
 
+_How many filtered ports were there?_
+
+
+_How many closed ports were there?_
+
+<img width="528" height="358" alt="Screenshot 2026-10-19 184157" src="https://github.com/user-attachments/assets/8857c28c-23bd-44e7-9ac4-df4d7a87e71f" />
+_What is the IP?_
+
+
+_What ports were open?_
+
+
+_What services were running on open ports?_
+
+
+_What is the OS?_
 
 _How many filtered ports were there?_
 
 
 _How many closed ports were there?_
 
+<img width="540" height="302" alt="Screenshot 2026-10-19 184216" src="https://github.com/user-attachments/assets/d115eea6-3860-4339-88dd-fcc973ebd2e7" />
+_What is the IP?_
 
 
+_What ports were open?_
+
+
+_What services were running on open ports?_
+
+
+_What is the OS?_
+
+_How many filtered ports were there?_
+
+
+_How many closed ports were there?_
 
 
 
