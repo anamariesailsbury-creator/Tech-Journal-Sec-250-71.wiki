@@ -34,55 +34,73 @@ _## Deliverable 2: Fill out the following questions with screenshots for all of 
 <img width="526" height="292" alt="Screenshot 2026-10-19 184135" src="https://github.com/user-attachments/assets/e3d93baf-6dc6-4297-bb5e-8c977abc9e8b" />
 
 _What is the IP?_
-
+    10.0.17.2
 
 _What ports were open?_
-
+    53/tcp
 
 _What services were running on open ports?_
-
+    PowerDNS Recursor 4.8.7
 
 _What is the OS?_
+    Linux 5.14 -6.8
 
 _How many filtered ports were there?_
-
+    100
 
 _How many closed ports were there?_
+    99
 
 <img width="528" height="358" alt="Screenshot 2026-10-19 184157" src="https://github.com/user-attachments/assets/8857c28c-23bd-44e7-9ac4-df4d7a87e71f" />
-_What is the IP?_
 
+_What is the IP?_
+    10.0.17.7
 
 _What ports were open?_
-
+    21/tcp
+    22/tcp
+    80/tcp
+    139/tcp
+    443/tcp
+    445/tcp
+    3306/tcp
+    8080/tcp
 
 _What services were running on open ports?_
-
+    vsftpd 3.0.5
+    OpenSSH 10.4p1 Debian 4
+    Apache httpd 2.4.68
+    Samba smbd 4
+    MariaDB 10.3.23
 
 _What is the OS?_
+    MAC
 
 _How many filtered ports were there?_
-
+    100
 
 _How many closed ports were there?_
+    92
 
 <img width="540" height="302" alt="Screenshot 2026-10-19 184216" src="https://github.com/user-attachments/assets/d115eea6-3860-4339-88dd-fcc973ebd2e7" />
-_What is the IP?_
 
+_What is the IP?_
+     10.0.17.8
 
 _What ports were open?_
-
+     None
 
 _What services were running on open ports?_
-
+     N/A
 
 _What is the OS?_
+     MAC
 
 _How many filtered ports were there?_
-
+     100
 
 _How many closed ports were there?_
-
+     100
 
 
 _Stop your wireshark capture and save it._
@@ -96,20 +114,19 @@ _Scan each other with an Intense Scan with UDP profile. Note: Only let the servi
 
 ### _Deliverable 3:_
 _What additional information could you find out about the services the hosts were running?_
-
+    I could see what was up and what was being run by the hosts. I was also able to see when services were opened.
 
 _What port number do you see, and can anyone else in the class see it? Be sure to include screenshots._
-
-
-
+     I was able to see that port 53 was open.
+<img width="608" height="542" alt="Screenshot 2026-10-19 183512" src="https://github.com/user-attachments/assets/043beae1-1ba9-4d4d-912f-05d6d2730457" />
 
 Stop your Wireshark capture and save the file. 
 Deliverable 4:
 _Filter for TCP traffic during your Quick Scan Plus. Do you see a full 3-way handshake on any ports? What does the presence or absence of a handshake tell you about whether a port is open or closed?_
-
+    I didn't see any handshakes. If there is a handshake present I would guess that all the involved ports are open and if there isn't a handshake a port isn't open.
 
 _Can you find the netcat traffic in your capture? What port does it appear on, and what protocol is it using?_
-
+    
 
 _If you were a defender reviewing this capture without knowing a scan had occurred, what would alert you that a scan was happening? List at least two indicators._
 
