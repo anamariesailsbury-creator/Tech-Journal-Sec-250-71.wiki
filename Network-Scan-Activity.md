@@ -123,32 +123,30 @@ _What port number do you see, and can anyone else in the class see it? Be sure t
 Stop your Wireshark capture and save the file. 
 Deliverable 4:
 _Filter for TCP traffic during your Quick Scan Plus. Do you see a full 3-way handshake on any ports? What does the presence or absence of a handshake tell you about whether a port is open or closed?_
-    I didn't see any handshakes. If there is a handshake present I would guess that all the involved ports are open and if there isn't a handshake a port isn't open.
+    I did see aa couple handshakes. If there is a handshake present I would guess that all the involved ports are open and if there isn't a handshake a port isn't open. It shows that there is a response when sending something.
 
 _Can you find the netcat traffic in your capture? What port does it appear on, and what protocol is it using?_
-    
+    Yes, they are on port 10.0.17.8 and using protocol TCP.
 
 _If you were a defender reviewing this capture without knowing a scan had occurred, what would alert you that a scan was happening? List at least two indicators._
-
+    Seeing a bunch of TCP's is a sign of a scan and a bunch of connection attempts.
 
 _Export a screenshot of the packet capture timeline. What does the traffic volume tell you about how "loud" an NMap scan is?_
+    If there is a lot of traffic it's louder and if there isn't much traffic it's quiet.
+<img width="1920" height="1080" alt="Screenshot 2026-10-22 194943" src="https://github.com/user-attachments/assets/a050b363-781a-4803-b65e-d587265ab120" />
 
 ### _Deliverable 5: Research & Reflection_
 _From what you saw, what do you believe are the top 3 security risks on the scanned systems? How would you begin to address these vulnerabilities?_
-
+      Having a bunch of ports open isn't good and should be kept closed unless in active use. There weren't a lot of filtered ports so things weren't properly protected by a firewall. 
 
 _How does network scanning help both attackers and defenders? What does this tell you about regular security audits?_
-
+     It's good for penetration testing. Scanning networks allows people to check if they have vulnerabilities  that can be taken advantage of.
 
 _What are the key differences between “Quick scan plus” and “Intense scan plus UDP”, and when would you use each in a real world scenario?_
-
+     The quick scan just does a basic low level scan while the intense scan looks for more and goes deeper. A quick scan is fast and an intense scan takes much longer to complete. Quick scan is useful for checking if ports are open or not. An intense scan is more for penetration testing as it gets more info.
 
 _Why do you think some ports show as “filtered” instead of “open” or “closed”? What does this tell you about network configuration?_
-
+     They did not bring up some ports because of a firewall or something that stopped the packets from being retrieved.
 
 _Why is it important to only scan networks and systems you have permission to scan? What could be the consequences of doing so unauthorized?_
-
-
-_Turn in a link to this lab in your tech journal on Canvas as the deliverable._
-
-
+     You could see information you don't have access to which is illegal.
