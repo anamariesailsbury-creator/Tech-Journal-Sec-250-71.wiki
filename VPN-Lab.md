@@ -64,16 +64,22 @@ _You can also check the Windows Event Viewer: Press Win + R, type eventvwr.msc, 
 _Deliverable 6: Using the logs from the locations above, answer the following questions, provide screenshot evidence from the logs for each question._
 
 _What time did the VPN tunnel come up? Find the line that shows that the interface was assigned the tunnel IP._
+        19:12:25
 
 _Search for the phrase “Initialization Sequence Completed”. What does this show about the tunnel state?_
+        The Initialization Sequence was Completed.
 
 _Find the bytes sent and received when the client and server pinged each other (Hint: right click on the VPN in the status bar and click “show status” then look on the bottom left for Bytes in and out)._
+        Server: 640 B in : 1340 B out.
+        Client: 740 B in  640 B out
+
 
 _Disconnect the VPN. Find the log entries from the disconnection. What is the last log entry before the process exits?_
+    
+<img width="906" height="61" alt="Screenshot 2026-11-09 185206" src="https://github.com/user-attachments/assets/395b8cf4-21c3-4784-9ce3-f973096915e8" />
 
 _On one of the machines, create another key and change the config file to use that key. What error message appears in the log when you use the wrong key? Where in the handshake does the authentication fail?_
-
-
+<img width="665" height="744" alt="Screenshot 2026-11-09 190713" src="https://github.com/user-attachments/assets/1f48cd4d-947a-4877-8dd6-eeb5b5d418c3" />
 
 
 
@@ -82,10 +88,22 @@ _There are other ways besides logs to see that we set up a VPN tunnel. For each 
 _If you disconnected the VPNs in the last deliverable, reconnect and make sure the right key is back in the config file._
 _Deliverable 7: For each of the Windows tools/locations below, run the associated command, screenshot the results, and reflect on what the results show._
 _Routing Table: route print _
+<img width="660" height="516" alt="Screenshot 2026-11-09 191808" src="https://github.com/user-attachments/assets/69d97d64-7a9e-44ed-9b38-9c4e23b996dc" />
+
 _Network Interfaces: ipconfig /all _
+<img width="618" height="619" alt="Screenshot 2026-11-09 191815" src="https://github.com/user-attachments/assets/27534528-ce4c-4a32-b786-82b1728ec18f" />
+
 _Active Connections: netstat -an _
+<img width="538" height="637" alt="Screenshot 2026-11-09 191819" src="https://github.com/user-attachments/assets/271b5bc3-3e02-4bde-9bcb-50174d20bf02" />
+
 _Process Owner: netstat -b _
+<img width="471" height="148" alt="Screenshot 2026-11-09 191823" src="https://github.com/user-attachments/assets/6d3e6004-0438-4317-9d03-50ce69a602c2" />
+
 _Event Viewer: eventvwr.msc → Application _
+<img width="644" height="324" alt="Screenshot 2026-11-09 191827" src="https://github.com/user-attachments/assets/e4c61e9b-6eb8-419b-80cf-15bff565078c" />
+
 _Windows Firewall Log: WF → Monitoring → Logging _
+<img width="637" height="366" alt="Screenshot 2026-11-09 191832" src="https://github.com/user-attachments/assets/e9581bc2-18fd-4470-87b2-4a757e1fda65" />
+
 
 _Deliverable 8: Do some research on what this same process would be like with asymmetric encryption. How much more difficult would it be? What would some benefits be?_
