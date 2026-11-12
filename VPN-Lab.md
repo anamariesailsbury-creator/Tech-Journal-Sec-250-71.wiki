@@ -107,3 +107,4 @@ _Windows Firewall Log: WF → Monitoring → Logging _
 
 
 _Deliverable 8: Do some research on what this same process would be like with asymmetric encryption. How much more difficult would it be? What would some benefits be?_
+    Having an asymmetric key would make the VPN more secure but it would make it harder to connect servers. Making two different keys and having to share on of them adds some difficulty to it.
