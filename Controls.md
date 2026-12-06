@@ -20,65 +20,65 @@
 
 **5. Configuration Management #5 - IMPACT ANALYSES**
 
-5.2 
+5.2 Security personal checks systems for threats or changes. Anything that could have impacted the system and it's information.
 
 
-**6. Contingency Planning #6 - Selected Control Name**
+**6. Contingency Planning #6 - ALTERNATE STORAGE SITE**
 
-6.2 Summarize & explain why the control
+6.2 Having an extra place to store things incase the main system goes down or is compromised. Duplicates of everything just incase.
 
 
-**7. Identification and Authentication #7 - Selected Control Name**
+**7. Identification and Authentication #7 - IDENTITY PROOFING**
     
-7.2 Summarize & explain why the control
+7.2 Verifying somebodies info so that it can be put in a system for future verification,
 
 
-**8. Incident Response #8 - Selected Control Name**
+**8. Incident Response #8 - INCIDENT RESPONSE TESTING**
 
-8.2 Summarize & explain why the control
-
-
-**9. Maintenance #9 - Selected Control Name**
-
-9.2 Summarize & explain why the control
+8.2 Testing the system to see if it can effectively identify threats or incidents. Simulations of attacks to see if the system is safe.
 
 
-**10. Media Protection #10 - Selected Control Name**
+**9. Maintenance #9 - TIMELY MAINTENANCE**
 
-10.2 Summarize & explain why the control
+9.2 Keeping systems running at maximum efficiency by maintaining it regularly. Checking things that are at increased risk regularly.
 
 
-**11. Physical and Environmental Protection #11 - Selected Control Name**
+**10. Media Protection #10 - MEDIA ACCESS**
+
+10.2 Only authorized people can access certain medias. Restricting media if it contains sensitive info.
+
+
+**11. Physical and Environmental Protection #11 - MONITORING PHYSICAL ACCESS**
      
-11.2 Summarize & explain why the control
+11.2 Having a system that tracks physical security and keeps logs. Monitors public and private parts of the organizations buildings and rooms.
 
 
-**12. Planning #12 - Selected Control Name**
+**12. Planning #12 - CENTRAL MANAGEMENT**
      
-12.2 Summarize & explain why the control
+12.2 Having a management for the entire organization. Makes sure that everything happens as it should, organizes and plans things. Automated tools for help in system wide management.
 
 
-**13. Program Management #13 - Selected Control Name**
+**13. Program Management #13 -  SYSTEM INVENTORY**
      
-13.2 Summarize & explain why the control
+13.2 Keeping inventory of systems so that they are all accounted. Organization wide inventory to keep track of everything. Makes sure systems and processes are still relevant.
 
 
-**14. Personnel Security #14 - Selected Control Name**
+**14. Personnel Security #14 - PERSONNEL SCREENING**
      
-14.2 Summarize & explain why the control
+14.2 Making sure that people accessing information or certain systems have the authorization to do so. Checking that the people have the required credentials and knowledge to correctly use the information or systems being accessed.
 
 
-**15. PII Processing and Transparency #15 - Selected Control Name**
+**15. PII Processing and Transparency #15 - CONSENT**
      
-15.2 Summarize & explain why the control
+15.2 Making sure people agree to have their information processed. opt-in and opt-out when organizations ask people for consent.
 
 
-**16. Risk Assessment #16 - Selected Control Name**
+**16. Risk Assessment #16 - RISK ASSESSMENT**
      
-16.2 Summarize & explain why the control
+16.2 Checking systems for vulnerabilities, making sure it's safe and secure. Calculating the risk of attack that systems face. Consistently checking for risks and looking for vulnerabilities.
 
 
-**17. System and Services Acquisition #17 - Selected Control Name**
+**17. System and Services Acquisition #17 - SYSTEM DOCUMENTATION**
      
 17.2 Summarize & explain why the control
 
