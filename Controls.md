@@ -1,10 +1,13 @@
 1. Access Control #1 - SEPARATION OF DUTIES
+
       1.2 Making sure that people have different duties and not multiple at a time to prevent abuse of privilege or overlap that could influence decisions.
 
 2. Awareness and Training #2 - ROLE-BASED TRAINING
+
      2.2 Training workers for specific roles and only giving them the training they need. More in depth role based training for management or technical roles. Training regularly helps it stay relevant and updated.
 
 3. Audit and Accountability #3 - TIME STAMPS
+
      3.2 Audit logs that can be checked or referenced if needed to be.
 
 4. Assessment, Authorization, and Monitoring #4 - CONTROL ASSESSMENTS
