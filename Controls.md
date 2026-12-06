@@ -1,17 +1,17 @@
-1. Access Control #1 - Selected Control Name
-      1.2 Summarize & explain why the control
+1. Access Control #1 - SEPARATION OF DUTIES
+      1.2 Making sure that people have different duties and not multiple at a time to prevent abuse of privilege or overlap that could influence decisions.
 
-2. Awareness and Training #2 - Selected Control Name
-     2.2 Summarize & explain why the control
+2. Awareness and Training #2 - ROLE-BASED TRAINING
+     2.2 Training workers for specific roles and only giving them the training they need. More in depth role based training for management or technical roles. Training regularly helps it stay relevant and updated.
 
-3. Audit and Accountability #3 - Selected Control Name
-     3.2 Summarize & explain why the control
+3. Audit and Accountability #3 - TIME STAMPS
+     3.2 Audit logs that can be checked or referenced if needed to be.
 
-4. Assessment, Authorization, and Monitoring #4 - Selected Control Name
-     4.2 Summarize & explain why the control
+4. Assessment, Authorization, and Monitoring #4 - CONTROL ASSESSMENTS
+     4.2 Making sure that assessments are done regularly and by professionals. Assessments done to make sure systems are working correctly along other things.
 
-5. Configuration Management #5 - Selected Control Name
-     5.2 Summarize & explain why the control
+5. Configuration Management #5 - IMPACT ANALYSES
+     5.2 
 
 6. Contingency Planning #6 - Selected Control Name
      6.2 Summarize & explain why the control
