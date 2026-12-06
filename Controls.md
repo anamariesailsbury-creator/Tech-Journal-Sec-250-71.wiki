@@ -1,6 +1,6 @@
 **1. Access Control #1 - SEPARATION OF DUTIES**
 
-      1.2 Making sure that people have different duties and not multiple at a time to prevent abuse of privilege or overlap that could influence decisions.
+1.2 Making sure that people have different duties and not multiple at a time to prevent abuse of privilege or overlap that could influence decisions.
 
 
 **2. Awareness and Training #2 - ROLE-BASED TRAINING**
