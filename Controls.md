@@ -80,19 +80,19 @@
 
 **17. System and Services Acquisition #17 - SYSTEM DOCUMENTATION**
      
-17.2 Summarize & explain why the control
+17.2 Logging everything done with a system. Documnting every step of the system beimg installed and used.
 
 
-**18. System and Communications Protection #18 - Selected Control Name**
+**18. System and Communications Protection #18 - SESSION AUTHENTICITY**
      
-18.2 Summarize & explain why the control
+18.2 Making sure that communications between two parties are real and valid. Keeping information being exchangd correct.
 
 
-**19. System and Information Integrity #19 - Selected Control Name**
+**19. System and Information Integrity #19 - ERROR HANDLING**
      
-19.2 Summarize & explain why the control
+19.2 Makes error notifications pop o=up if a password or username is put in wrong. Logs the error nut not the information.
 
 
-**20. Supply Chain Risk Management #20 - Selected Control Name**
+**20. Supply Chain Risk Management #20 - PROVENANCE**
 
-20.2 Summarize & explain why the control
+20.2 keeping track of the origin of things and where they come from. logging creation and movement of systems or information.
